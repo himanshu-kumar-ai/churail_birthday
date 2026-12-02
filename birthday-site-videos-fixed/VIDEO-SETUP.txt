@@ -1,0 +1,12 @@
+BIRTHDAY WEBSITE — VIDEO PLAYBACK FIX
+
+The five uploaded MP4 videos have been added to the videos/ folder and connected to the Memories page:
+- videos/memory-01.mp4
+- videos/memory-02.mp4
+- videos/memory-03.mp4
+- videos/memory-04.mp4
+- videos/memory-05.mp4
+
+Open index.html through a local web server or host the entire extracted folder. Keep the videos/ folder beside memories.html. Do not move or rename individual video files.
+
+For a quick local test on Windows: open the extracted folder in VS Code and use the Live Server extension, then open the shown localhost URL.
